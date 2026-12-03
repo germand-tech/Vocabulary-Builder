@@ -250,7 +250,8 @@ function normalizeText(text) {
     "ok": "okay", "im": "i am", "i'm": "i am", "mister": "mr",
     "missus": "mrs", "goodbye": "bye", "good-bye": "bye", "bye-bye": "bye",
     "u": "you", "r": "are", "mornin": "morning",
-    "smokey": "smoky"
+    "smokey": "smoky",
+    "wine": "whine"
   };
 
   // 7. Limpieza final de caracteres especiales (mantiene letras, números y espacios)
